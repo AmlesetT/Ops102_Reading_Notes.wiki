@@ -18,3 +18,6 @@ This topic matters as it relates to what we are studying in this module and more
 
 Source Title: The Big Hack: How China Used a Tiny Chip to Infiltrate U.S. Companies
 Source Link: https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies?leadSource=uverify%20wall 
+
+## Things I want to know more about
+Are microchips implanted in animals and humans the same kind of microchip that was used in this sort of attack?
