@@ -8,7 +8,7 @@ This topic matters since the BIOS is responsible for initializing the hardware a
 > Basic Input-Output System (BIOS) is a small piece of software interface that is stored on the motherboard of a computer and is responsible for communicating between the hardware and the loading of the operating system.
 
 (2) Use analogies from your previous background to explain what happens during the booting process?
-> The CPU is the 
+> The CPU is the vehicle, so getting into the vehicle attempting to start the car's ignition without the car key will not work. It needs the car key in the car in order to be able to start the ignition and turn on the necessary systems to then be functioning and drivable by the user.
 
 (3) What is the “Power On Self Test”?
 > Power On Self Test (POST) is a diagnostic tool used to ensure all components are starting up correctly. More specifically, checking the internal hardware components for compatibility and connection.
