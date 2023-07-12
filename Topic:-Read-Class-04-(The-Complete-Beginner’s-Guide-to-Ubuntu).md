@@ -16,7 +16,7 @@ This topic matters as Ubuntu is a highly accessible and free source to utilize f
 (4) How do I install software from the command line?
 > To install software from the command line, just open a terminal window then type this exact command to update your system: 
 
-> > > > sudo apt update && sudo apt upgrade -y > > > > 
+> > > sudo apt update && sudo apt upgrade -y 
 
 Source Title: The Complete Beginner’s Guide to Ubuntu
 Source Link: https://web.archive.org/web/20220312030901/https://www.lifewire.com/beginners-guide-to-ubuntu-2205722 
