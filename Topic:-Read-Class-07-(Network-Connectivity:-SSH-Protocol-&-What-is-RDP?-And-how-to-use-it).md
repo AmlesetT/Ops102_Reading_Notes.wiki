@@ -5,6 +5,7 @@ Topic: Read Class 07 (Network Connectivity: SSH Protocol & What is RDP? And how 
 This topic matters as it explains the tools available to use computer access for one machine from the network of another computer machine. It readily enables users to gain remote access from other locations. 
 
 SSH Protocol:
+
 (1) What is the Secure Shell (SSH) Protocol?
 > The Secure Shell (SSH) Protocol is a modern standard for remote terminal access. 
 
@@ -21,6 +22,7 @@ SSH Protocol:
 > "The Secure File Transfer Protocol (SFTP) or (SSH File Transfer Protocol) is probably the most widely used secure file transfer protocol today, and runs over SSH" (from SSH.com). It essentially "uses secure shell encryption to provide a high level of security for sending and receiving file transfers" (from precisely.com).
 
 What is RDP? And how to use it:
+
 (1) What is Windows Remote Desktop Connection?
 > "The Windows Remote Desktop Connection tool gives users the ability to connect to a remote Windows PC or server over the internet or on a local network, giving them full access to the tools and software installed on it" (from What is RDP? And how to use it).
 
